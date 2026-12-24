@@ -132,9 +132,12 @@ document.addEventListener('DOMContentLoaded', () => {
   // --- 📱 Smart Dispatcher (Auto Appends ?dispatch=true to hide return buttons) ---
   function getTargetUrl() {
     const relativePath = selectTool.value;
+    const separator = relativePath.includes('?') ? '&' : '?';
+    if (/^https?:\/\//i.test(relativePath)) {
+      return relativePath.includes('dispatch=true') ? relativePath : relativePath + separator + 'dispatch=true';
+    }
     const baseUrl = window.location.href.substring(0, window.location.href.lastIndexOf('/') + 1);
     // Auto append ?dispatch=true for security
-    const separator = relativePath.includes('?') ? '&' : '?';
     return baseUrl + relativePath + separator + 'dispatch=true';
   }
 
@@ -250,3 +253,23 @@ document.addEventListener('DOMContentLoaded', () => {
     setup();
   }
 })();
+
+document.addEventListener('DOMContentLoaded', () => {
+  const trigger = document.getElementById('electionShareHall4');
+  const dialog = document.getElementById('electionDispatch');
+  const copy = document.getElementById('copyElectionLink');
+  const dismiss = document.getElementById('dismissElection');
+  if (!trigger || !dialog) return;
+  trigger.onclick = () => {
+    if (copy) copy.textContent = '複製學生網址';
+    dialog.showModal();
+  };
+  if (dismiss) dismiss.onclick = () => dialog.close();
+  if (copy) {
+    copy.onclick = async () => {
+      const field = dialog.querySelector('input');
+      try { await navigator.clipboard.writeText(field.value); copy.textContent = '已複製'; }
+      catch { field.select(); copy.textContent = '請手動複製'; }
+    };
+  }
+});

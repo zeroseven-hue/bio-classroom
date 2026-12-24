@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>班級經營與導師神器大廳 - bio-classroom (大廳四)</title>
-  <link rel="stylesheet" href="style.css?v=2.1">
+  <link rel="stylesheet" href="style.css?v=2.3_elec">
   <!-- QRCode.js CDN for QR Code Generation -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <style id="zeroFlashPinShield">
@@ -76,7 +76,7 @@
 
     <main class="lobby-main">
       <div class="lobby-bar-actions">
-        <h2>🏫 導師神器與班級經營工具選單 (共 8 款神器 ‧ 分類收合導覽)</h2>
+        <h2>🏫 導師神器與班級經營工具選單 (共 9 款神器 ‧ 分類收合導覽)</h2>
         <div class="collapse-all-buttons">
           <button id="btnExpandAll" class="btn-toggle-all">📂 全部展開</button>
           <button id="btnCollapseAll" class="btn-toggle-all">📁 全部折疊</button>
@@ -172,7 +172,7 @@
         <div class="category-header">
           <div class="cat-title-group">
             <span class="cat-icon">🏫</span>
-            <h3>日常班務與幹部座位工具組 <span class="count-badge">3 款</span></h3>
+            <h3>日常班務與幹部座位工具組 <span class="count-badge">4 款</span></h3>
           </div>
           <button class="btn-collapse-toggle">
             <span class="toggle-text">▲ 折疊收合</span>
@@ -196,6 +196,23 @@
               </div>
               <div class="card-actions">
                 <a href="cadre-election/index.html?v=1.0" class="btn-launch btn-purple">🗳️ 開啟幹部遴選系統</a>
+              </div>
+            </div>
+
+            <!-- 工具 5b: 無記名幹部與小老師實習選舉（跨廳雲端平板版） -->
+            <div class="tool-card card-cloud-election">
+              <div class="card-badge bg-blue">跨廳雲端版</div>
+              <div class="card-icon">🗳️</div>
+              <h3>無記名幹部與小老師實習選舉</h3>
+              <p class="card-desc">大廳三連動雲端平板版！支援 31 種職務、兩週實習評分、依名額複選投票、遞補指派與本機姓名對照。</p>
+              <div class="card-tags">
+                <span>📱 平板 QR 投票</span>
+                <span>🔐 本機姓名保護</span>
+                <span>🖨️ A4 公告海報</span>
+              </div>
+              <div class="card-actions cloud-election-actions">
+                <button type="button" class="btn-launch election-qr" id="electionShareHall4">📱 派發學生 QR</button>
+                <a href="https://zeroseven-hue.github.io/bio-tools/class-election/teacher.html?v=20261225v7" class="btn-launch btn-blue">🚀 導師預覽／管理</a>
               </div>
             </div>
 
@@ -284,6 +301,7 @@
                 <select id="selectTool" class="styled-select">
                   <option value="orientation/index.html">🎒 七年級新生始業輔導管理面板 (Orientation)</option>
                   <option value="cadre-election/index.html">🗳️ 班級幹部遴選與紀錄系統 (Cadre Election)</option>
+                  <option value="https://zeroseven-hue.github.io/bio-tools/class-election/index.html?v=20261225v7">🗳️ 無記名幹部與小老師實習選舉（雲端平板版）</option>
                   <option value="textbook-check/index.html">📚 新生教科書發放核對板 (Textbook Check)</option>
                   <option value="form-check/index.html">📋 新生開學表單與繳交資料檢核系統 (Form Check)</option>
                   <option value="duty-assignment/index.html">🧹 班級任務分配工具 (Duty Assignment)</option>
@@ -320,7 +338,7 @@
 
     </div>
 
-  <script src="app.js?v=2.2_zf"></script>
+  <script src="app.js?v=2.3_elec"></script>
 
 
 <!-- 全站統一版權與研發宣告頁尾 -->
@@ -332,5 +350,16 @@
   </div>
 </footer>
 
+<dialog id="electionDispatch" aria-labelledby="dispatchTitle">
+  <h2 id="dispatchTitle">無記名幹部與小老師實習選舉</h2>
+  <p>請用平板掃描，選擇自己的座號</p>
+  <img src="https://zeroseven-hue.github.io/bio-tools/class-election/student-qr.svg" alt="選舉學生入口 QR Code">
+  <input readonly aria-label="學生網址" value="https://zeroseven-hue.github.io/bio-tools/class-election/?dispatch=true">
+  <div>
+    <button type="button" id="copyElectionLink">複製學生網址</button>
+    <button type="button" id="dismissElection">關閉</button>
+  </div>
+  <p>入班前，請導師先到 <a href="https://zeroseven-hue.github.io/bio-tools/class-election/teacher.html?manage=1" target="_blank" rel="noopener">導師管理</a> 開放全班。</p>
+</dialog>
 </body>
 </html>
