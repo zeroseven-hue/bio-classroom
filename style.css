@@ -434,7 +434,7 @@ body {
 .btn-indigo { background: linear-gradient(135deg, #6366f1, #4f46e5); }
 .btn-gold { background: linear-gradient(135deg, #f59e0b, #d97706); }
 
-.cloud-election-actions { display: grid; grid-template-columns: 1fr 1.15fr; gap: 8px; margin-top: auto; width: 100%; }
+.cloud-election-actions { display: grid; grid-template-columns: 1.15fr 1fr; gap: 8px; margin-top: auto; width: 100%; }
 .cloud-election-actions .btn-launch { margin: 0; padding: 11px 6px; min-height: 48px; font-size: clamp(13px, 1vw, 15px); cursor: pointer; border: none; align-self: stretch; max-width: none; }
 .cloud-election-actions .election-qr { border: 2px solid #078750 !important; background: #effff6 !important; color: #06633e !important; }
 #electionDispatch { margin: auto; border: 0; border-radius: 22px; background: #ffffff; color: #10274b; width: min(96vw, 640px); max-height: 96dvh; padding: 22px; text-align: center; }
