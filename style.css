@@ -434,9 +434,13 @@ body {
 .btn-indigo { background: linear-gradient(135deg, #6366f1, #4f46e5); }
 .btn-gold { background: linear-gradient(135deg, #f59e0b, #d97706); }
 
-.cloud-election-actions { display: grid; grid-template-columns: 1.15fr 1fr; gap: 8px; margin-top: auto; width: 100%; }
-.cloud-election-actions .btn-launch { margin: 0; padding: 11px 6px; min-height: 48px; font-size: clamp(13px, 1vw, 15px); cursor: pointer; border: none; align-self: stretch; max-width: none; }
-.cloud-election-actions .election-qr { border: 2px solid #078750 !important; background: #effff6 !important; color: #06633e !important; }
+.cloud-election-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; width: 100%; align-items: stretch; }
+.cloud-election-actions .btn-launch { margin: 0; padding: 11px 10px; border-radius: 12px; font-size: 0.92rem; font-weight: 800; white-space: nowrap; box-sizing: border-box; cursor: pointer; border: 1.5px solid transparent; align-self: stretch; max-width: none; min-width: 0; }
+.cloud-election-actions .election-qr { border: 1.5px solid #16a34a !important; background: #f0fdf4 !important; color: #15803d !important; }
+.cloud-election-actions .election-qr:hover { background: #dcfce7 !important; border-color: #15803d !important; }
+[data-theme="dark"] .cloud-election-actions .election-qr { background: rgba(22, 163, 74, 0.16) !important; color: #4ade80 !important; border-color: #22c55e !important; }
+[data-theme="dark"] .cloud-election-actions .election-qr:hover { background: rgba(22, 163, 74, 0.28) !important; color: #86efac !important; }
+@media (max-width: 390px) { .cloud-election-actions .btn-launch { font-size: 0.84rem; padding: 10px 8px; } }
 #electionDispatch { margin: auto; border: 0; border-radius: 22px; background: #ffffff; color: #10274b; width: min(96vw, 640px); max-height: 96dvh; padding: 22px; text-align: center; }
 #electionDispatch::backdrop { background: rgba(7, 21, 45, 0.85); }
 #electionDispatch img { display: block; width: min(100%, 48vh); margin: auto; }
