@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-art="crayon">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>班級萬用賀喜機 v3.0 ‧ 喜慶派對版</title>
+<title>班級萬用賀喜機 v4.0 ‧ 蠟筆塗鴉 × 立體黏土雙畫風</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
@@ -25,17 +25,90 @@
   :root {
     --font-sans: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
     --font-serif: "Noto Serif TC", "PMingLiU", "DFKai-SB", serif;
-    --bg-page: linear-gradient(155deg, #fff9ea 0%, #ffefc9 48%, #ffe0a8 100%);
-    --card-bg: rgba(255, 253, 246, 0.94);
-    --card-border: #e8be66;
-    --ink: #522416;
-    --ink-soft: #85523b;
-    --red: #c92c28;
-    --red-dark: #941c1a;
-    --gold: #f0b940;
-    --gold-deep: #b87614;
-    --cream: #fff8e7;
-    --shadow-warm: 0 18px 42px rgba(138, 66, 22, 0.16);
+    --ink: #3b2318;
+    --ink-soft: #754a34;
+    --red: #d9352b;
+    --red-dark: #a31f1d;
+    --gold: #f5b93a;
+  }
+
+  /* ===== Art Style 1: Quirky Hand-Drawn Crayon Doodle (Default) ===== */
+  html[data-art="crayon"] {
+    --page-bg: #fff6dc;
+    --card-bg: #fffdf5;
+    --card-border: 2.5px solid #3b2318;
+    --card-radius: 22px;
+    --card-shadow: 4px 5px 0 #3b2318;
+    --sub-bg: #fff5d6;
+    --sub-border: 2px solid #3b2318;
+    --sub-radius: 16px;
+    --sub-shadow: 2px 3px 0 rgba(59, 35, 24, 0.25);
+    --stage-border: 3.5px solid #3b2318;
+    --stage-shadow: 6px 7px 0 #3b2318;
+    --stage-radius: 24px;
+    --btn-border: 2.5px solid #3b2318;
+    --btn-shadow-primary: 0 5px 0 #3b2318;
+    --btn-shadow-bonus: 0 5px 0 #3b2318;
+    --plaque-bg: #fffaf0;
+    --plaque-border: 3px solid #3b2318;
+    --plaque-shadow: 4px 4px 0 #3b2318;
+    --bubble-bg: #fffbe6;
+    --bubble-border: 2.5px solid #3b2318;
+    --bubble-shadow: 2px 3px 0 #3b2318;
+    --banner-bg: #d9382e;
+    --banner-border: 3px solid #3b2318;
+    --banner-shadow: 4px 5px 0 #3b2318;
+  }
+
+  /* ===== Art Style 2: Tactile Polymer Clay / Claymorphism ===== */
+  html[data-art="clay"] {
+    --page-bg: linear-gradient(155deg, #fff5eb 0%, #fcebd6 50%, #f5dfc5 100%);
+    --card-bg: #fffaf3;
+    --card-border: 1.5px solid rgba(255, 255, 255, 0.9);
+    --card-radius: 28px;
+    --card-shadow:
+      0 14px 30px rgba(152, 86, 36, 0.16),
+      inset 0 4px 7px rgba(255, 255, 255, 0.95),
+      inset 0 -5px 10px rgba(208, 150, 88, 0.22);
+    --sub-bg: #fdf2e3;
+    --sub-border: 1px solid rgba(255, 255, 255, 0.85);
+    --sub-radius: 20px;
+    --sub-shadow:
+      0 6px 14px rgba(148, 84, 34, 0.1),
+      inset 0 3px 5px rgba(255, 255, 255, 0.9),
+      inset 0 -3px 6px rgba(206, 150, 92, 0.16);
+    --stage-border: 4px solid rgba(255, 255, 255, 0.9);
+    --stage-shadow:
+      0 18px 40px rgba(145, 76, 26, 0.22),
+      inset 0 4px 8px rgba(255, 255, 255, 0.8);
+    --stage-radius: 32px;
+    --btn-border: 1.5px solid rgba(255, 255, 255, 0.72);
+    --btn-shadow-primary:
+      0 8px 18px rgba(190, 42, 32, 0.34),
+      inset 0 4px 6px rgba(255, 255, 255, 0.36),
+      inset 0 -5px 8px rgba(118, 18, 16, 0.38);
+    --btn-shadow-bonus:
+      0 8px 18px rgba(196, 128, 16, 0.3),
+      inset 0 4px 6px rgba(255, 255, 255, 0.55),
+      inset 0 -5px 8px rgba(158, 92, 8, 0.32);
+    --plaque-bg: #fffbf4;
+    --plaque-border: 2px solid rgba(255, 255, 255, 0.95);
+    --plaque-shadow:
+      0 10px 22px rgba(140, 74, 24, 0.16),
+      inset 0 4px 7px rgba(255, 255, 255, 0.95),
+      inset 0 -4px 8px rgba(212, 160, 102, 0.22);
+    --bubble-bg: #fffdf7;
+    --bubble-border: 1.5px solid rgba(255, 255, 255, 0.95);
+    --bubble-shadow:
+      0 6px 14px rgba(128, 62, 18, 0.16),
+      inset 0 2px 4px rgba(255, 255, 255, 0.95),
+      inset 0 -2px 5px rgba(212, 162, 108, 0.22);
+    --banner-bg: linear-gradient(135deg, #e84b3e, #c92d27);
+    --banner-border: 2.5px solid rgba(255, 244, 210, 0.9);
+    --banner-shadow:
+      0 10px 24px rgba(168, 36, 26, 0.3),
+      inset 0 3px 6px rgba(255, 255, 255, 0.35),
+      inset 0 -4px 8px rgba(112, 18, 14, 0.35);
   }
 
   html.dispatch-mode a[href*="index.html"],
@@ -47,24 +120,23 @@
   html, body { margin: 0; padding: 0; min-height: 100vh; }
   body {
     font-family: var(--font-sans);
-    background: var(--bg-page);
+    background: var(--page-bg);
     color: var(--ink);
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
+    transition: background 0.3s ease;
   }
   button, input, textarea, select { font: inherit; }
 
-  /* Subtle warm festive dots */
-  body::before {
+  /* Subtle paper grain dots for crayon mode */
+  html[data-art="crayon"] body::before {
     content: "";
     position: fixed;
     inset: 0;
     pointer-events: none;
-    background-image:
-      radial-gradient(rgba(220, 120, 40, 0.11) 1.5px, transparent 1.5px),
-      radial-gradient(rgba(255, 255, 255, 0.55) 2px, transparent 2px);
-    background-size: 38px 38px, 64px 64px;
-    background-position: 0 0, 20px 24px;
+    background-image: radial-gradient(rgba(130, 82, 42, 0.12) 1px, transparent 1px);
+    background-size: 20px 20px;
+    opacity: 0.45;
     z-index: 0;
   }
 
@@ -80,7 +152,7 @@
     gap: 12px;
   }
 
-  /* ================= Clean Bright Topbar ================= */
+  /* ================= Topbar ================= */
   .topbar {
     display: flex;
     align-items: center;
@@ -88,10 +160,11 @@
     flex-wrap: wrap;
     gap: 10px 14px;
     padding: 9px 16px;
-    border-radius: 20px;
+    border-radius: var(--card-radius);
     background: var(--card-bg);
-    border: 2px solid #ecc676;
-    box-shadow: 0 10px 26px rgba(150, 78, 22, 0.12), inset 0 1px 0 #fff;
+    border: var(--card-border);
+    box-shadow: var(--card-shadow);
+    transition: all 0.28s ease;
   }
   .topbar-left {
     display: flex;
@@ -105,15 +178,16 @@
     gap: 5px;
     padding: 6px 13px;
     border-radius: 999px;
-    background: #fff2cf;
-    border: 1.5px solid #e3b457;
-    color: #6b3019;
+    background: var(--sub-bg);
+    border: var(--sub-border);
+    box-shadow: var(--sub-shadow);
+    color: var(--ink);
     text-decoration: none;
     font-size: 13px;
     font-weight: 800;
-    transition: transform 0.15s ease, background 0.15s ease;
+    transition: transform 0.14s ease;
   }
-  .btn-back:hover { background: #ffe4a3; transform: translateY(-1px); }
+  .btn-back:hover { transform: translateY(-1px); }
 
   .brand {
     display: flex;
@@ -123,13 +197,14 @@
   .brand-badge {
     width: 40px;
     height: 40px;
-    border-radius: 13px;
-    background: linear-gradient(145deg, #e03a32, #b5211e);
+    border-radius: 14px;
+    background: linear-gradient(145deg, #ee4b3e, #c42922);
+    border: var(--btn-border);
     color: #fff6cf;
     display: grid;
     place-items: center;
-    font-size: 21px;
-    box-shadow: 0 5px 14px rgba(185, 36, 32, 0.32), inset 0 1px 1px rgba(255,255,255,0.45);
+    font-size: 20px;
+    box-shadow: var(--sub-shadow);
   }
   .brand-title {
     margin: 0;
@@ -137,7 +212,7 @@
     font-size: clamp(20px, 2.3vw, 25px);
     font-weight: 900;
     color: var(--red-dark);
-    letter-spacing: 0.04em;
+    letter-spacing: 0.03em;
     line-height: 1.15;
   }
   .brand-sub {
@@ -158,17 +233,18 @@
     gap: 6px;
     padding: 4px 6px 4px 12px;
     border-radius: 999px;
-    background: #fff3d1;
-    border: 1.5px solid #e4b554;
+    background: var(--sub-bg);
+    border: var(--sub-border);
+    box-shadow: var(--sub-shadow);
     font-size: 13px;
     font-weight: 900;
-    color: #7c3515;
+    color: var(--ink);
   }
   .class-pill select,
   .class-pill input {
     background: #fff;
-    color: #7c2418;
-    border: 1.5px solid #e4b554;
+    color: #8a201b;
+    border: 1.5px solid rgba(90, 50, 30, 0.35);
     border-radius: 999px;
     padding: 3px 9px;
     font-size: 13px;
@@ -184,55 +260,56 @@
     padding: 7px 13px;
     border-radius: 999px;
     background: #fff;
-    border: 1.5px solid #e4b554;
-    color: #6b3019;
+    border: var(--sub-border);
+    box-shadow: var(--sub-shadow);
+    color: var(--ink);
     font-size: 13px;
     font-weight: 800;
     cursor: pointer;
-    transition: all 0.16s ease;
+    transition: transform 0.14s ease;
     white-space: nowrap;
   }
-  .util-btn:hover { background: #fff3d1; transform: translateY(-1px); }
+  .util-btn:hover { transform: translateY(-1px); }
   .util-btn.active {
-    background: linear-gradient(135deg, #d9382e, #ab201d);
-    color: #fff8d9;
-    border-color: #941c1a;
-    box-shadow: 0 4px 12px rgba(185, 36, 32, 0.28);
+    background: linear-gradient(135deg, #e03f34, #b5241e);
+    color: #fff8db;
   }
 
-  /* ================= Main Layout ================= */
+  /* ================= Layout ================= */
   .workspace {
     display: grid;
-    grid-template-columns: minmax(0, 1.68fr) minmax(300px, 0.72fr);
+    grid-template-columns: minmax(0, 1.66fr) minmax(308px, 0.74fr);
     gap: 16px;
     align-items: stretch;
   }
   body.focus-mode .workspace { grid-template-columns: 1fr; }
   body.focus-mode .panel { display: none; }
   body.focus-mode .stage { min-height: calc(100vh - 180px); }
-  body.focus-mode .app { padding-bottom: 82px; }
+  body.focus-mode .app { padding-bottom: 84px; }
 
-  /* ================= Illustrated Celebration Stage ================= */
+  /* ================= Stage ================= */
   .stage {
     position: relative;
-    min-height: 590px;
-    border-radius: 28px;
+    min-height: 595px;
+    border-radius: var(--stage-radius);
     overflow: hidden;
-    border: 4px solid #f0b940;
-    box-shadow:
-      0 20px 48px rgba(132, 58, 16, 0.26),
-      0 0 0 2px #a61e1c,
-      inset 0 2px 0 rgba(255, 250, 224, 0.75);
-    background-color: #fff2cf;
-    background-image: url("./assets/stage-bg.webp?v=3.0");
+    border: var(--stage-border);
+    box-shadow: var(--stage-shadow);
+    background-color: #fff3d2;
     background-size: cover;
     background-position: center bottom;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    transition: border-radius 0.28s ease, box-shadow 0.28s ease, border 0.28s ease;
+  }
+  html[data-art="crayon"] .stage {
+    background-image: url("./assets/crayon-bg.webp?v=4.0");
+  }
+  html[data-art="clay"] .stage {
+    background-image: url("./assets/clay-bg.webp?v=4.0");
   }
 
-  /* Ambient golden shimmer canvas */
   #sparkleCanvas {
     position: absolute;
     inset: 0;
@@ -248,16 +325,15 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    padding: 20px clamp(16px, 3vw, 36px) 16px;
+    padding: 18px clamp(14px, 3vw, 34px) 16px;
   }
 
-  /* Status Strip */
   .stage-status {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    padding: 0 clamp(28px, 6vw, 88px);
+    padding: 0 clamp(22px, 5vw, 72px);
     margin-bottom: 6px;
     flex-wrap: wrap;
   }
@@ -267,78 +343,70 @@
     gap: 6px;
     padding: 5px 14px;
     border-radius: 999px;
-    background: rgba(255, 252, 240, 0.92);
-    border: 2px solid #e6b44d;
-    color: #7c2d12;
+    background: var(--plaque-bg);
+    border: var(--sub-border);
+    box-shadow: var(--sub-shadow);
+    color: var(--ink);
     font-size: 13px;
     font-weight: 900;
-    box-shadow: 0 4px 12px rgba(140, 62, 16, 0.16);
   }
   .round-pill {
     display: none;
     padding: 5px 15px;
     border-radius: 999px;
-    background: linear-gradient(135deg, #d9352b, #a31b1a);
-    border: 2px solid #ffe08a;
+    background: var(--banner-bg);
+    border: var(--sub-border);
     color: #fff8db;
     font-size: 14px;
     font-weight: 900;
-    box-shadow: 0 5px 14px rgba(163, 27, 26, 0.35);
-    animation: popBounce 0.36s cubic-bezier(0.2, 1.45, 0.4, 1);
+    box-shadow: var(--sub-shadow);
+    animation: popBounce 0.34s cubic-bezier(0.2, 1.45, 0.4, 1);
   }
   .round-pill.show { display: inline-flex; align-items: center; gap: 4px; }
 
-  /* Bright Cream & Gold Plaque */
   .plaque {
-    position: relative;
     margin: 0 auto 8px;
-    width: min(88%, 680px);
-    padding: 14px 26px 16px;
-    border-radius: 22px;
-    background: linear-gradient(180deg, rgba(255, 253, 244, 0.95) 0%, rgba(255, 241, 200, 0.94) 100%);
-    border: 3px solid #d99b26;
-    box-shadow:
-      0 12px 26px rgba(140, 60, 14, 0.22),
-      0 0 0 2px rgba(255, 248, 220, 0.8),
-      inset 0 2px 0 #fff;
+    width: min(88%, 670px);
+    padding: 13px 24px 15px;
+    border-radius: var(--card-radius);
+    background: var(--plaque-bg);
+    border: var(--plaque-border);
+    box-shadow: var(--plaque-shadow);
     text-align: center;
+    transition: all 0.28s ease;
   }
   .plaque-tag {
     display: inline-block;
     padding: 2px 12px;
     border-radius: 999px;
-    background: #c92c28;
-    color: #fff6cf;
+    background: #d9352b;
+    color: #fff7d6;
     font-size: 12px;
     font-weight: 900;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
     margin-bottom: 4px;
   }
   .plaque h2 {
     margin: 0;
     font-family: var(--font-serif);
-    font-size: clamp(28px, 4vw, 48px);
+    font-size: clamp(27px, 4vw, 46px);
     font-weight: 900;
-    color: #9e1b18;
+    color: #a31f1d;
     line-height: 1.12;
-    letter-spacing: 0.04em;
-    text-shadow: 0 2px 0 rgba(255, 255, 255, 0.85);
   }
   .plaque p {
-    margin: 5px 0 0;
-    font-size: clamp(14px, 1.8vw, 19px);
+    margin: 4px 0 0;
+    font-size: clamp(14px, 1.75vw, 18px);
     font-weight: 800;
-    color: #7c3f1c;
-    line-height: 1.35;
+    color: var(--ink-soft);
   }
 
-  /* Medal Rail */
   .medal-rail {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 8px;
-    min-height: 32px;
+    min-height: 30px;
     margin: 0 auto 14px;
     max-width: 780px;
   }
@@ -346,21 +414,21 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 5px 12px 5px 6px;
+    padding: 4px 12px 4px 5px;
     border-radius: 999px;
-    background: linear-gradient(135deg, #fff8dc, #ffdf80);
-    border: 2px solid #c98617;
-    color: #6b230f;
+    background: #ffe99e;
+    border: var(--sub-border);
+    box-shadow: var(--sub-shadow);
+    color: var(--ink);
     font-size: 13px;
     font-weight: 900;
-    box-shadow: 0 5px 12px rgba(130, 58, 12, 0.22);
-    animation: medalPop 0.36s cubic-bezier(0.2, 1.4, 0.4, 1);
+    animation: medalPop 0.34s cubic-bezier(0.2, 1.4, 0.4, 1);
   }
   .medal-num {
     width: 22px;
     height: 22px;
     border-radius: 50%;
-    background: linear-gradient(135deg, #d9352b, #9e1b18);
+    background: #d9352b;
     color: #fff6cf;
     font-size: 12px;
     font-weight: 900;
@@ -368,15 +436,15 @@
     place-items: center;
   }
 
-  /* Arena: Trophy or Illustrated Chibi Characters */
+  /* Arena */
   .arena {
     position: relative;
     flex: 1;
-    min-height: 270px;
+    min-height: 265px;
     display: flex;
     align-items: flex-end;
     justify-content: center;
-    padding: 6px 8px 4px;
+    padding: 8px 6px 4px;
   }
 
   .idle-wrap {
@@ -388,42 +456,42 @@
     text-align: center;
   }
   .idle-trophy-img {
-    width: clamp(190px, 23vw, 270px);
+    width: clamp(190px, 23vw, 260px);
     height: auto;
     object-fit: contain;
-    filter: drop-shadow(0 18px 22px rgba(145, 76, 16, 0.34));
+    filter: drop-shadow(0 16px 20px rgba(120, 62, 18, 0.28));
     animation: trophyFloat 2.8s ease-in-out infinite;
     user-select: none;
     pointer-events: none;
   }
   .idle-shadow {
-    width: 140px;
+    width: 145px;
     height: 18px;
-    margin-top: -12px;
+    margin-top: -10px;
     border-radius: 50%;
-    background: radial-gradient(ellipse, rgba(128, 60, 12, 0.34) 0%, transparent 72%);
+    background: radial-gradient(ellipse, rgba(105, 52, 18, 0.3) 0%, transparent 72%);
     animation: shadowBreath 2.8s ease-in-out infinite;
   }
   .idle-label {
     margin-top: 8px;
     padding: 5px 18px;
     border-radius: 999px;
-    background: rgba(255, 250, 232, 0.88);
-    border: 1.5px solid #e6b44d;
+    background: var(--plaque-bg);
+    border: var(--sub-border);
+    box-shadow: var(--sub-shadow);
     font-size: 15px;
     font-weight: 900;
-    color: #8c2d19;
-    box-shadow: 0 4px 12px rgba(130, 58, 12, 0.14);
+    color: #9e221d;
   }
 
-  /* Character Stage Cast */
+  /* Cast Row */
   .cast {
     display: none;
     width: 100%;
     max-width: 960px;
     align-items: flex-end;
     justify-content: center;
-    gap: clamp(-14px, 0.2vw, 6px);
+    gap: clamp(-10px, 0.4vw, 8px);
     padding-bottom: 4px;
   }
   .cast.show { display: flex; }
@@ -435,103 +503,92 @@
     flex-direction: column;
     align-items: center;
     transform-origin: bottom center;
-    animation: charPopIn 0.38s cubic-bezier(0.18, 1.45, 0.38, 1) forwards, charBounce 0.64s ease-in-out 0.38s infinite;
+    animation: charPopIn 0.38s cubic-bezier(0.18, 1.45, 0.38, 1) forwards, charBounce 0.66s ease-in-out 0.38s infinite;
   }
   .char-card:nth-child(2) { animation-delay: 0s, 0.12s; }
   .char-card:nth-child(3) { animation-delay: 0s, 0.24s; }
   .char-card:nth-child(4) { animation-delay: 0s, 0.36s; }
   .char-card:nth-child(5) { animation-delay: 0s, 0.48s; }
   .char-card.hero {
-    flex-basis: clamp(136px, 24%, 240px);
+    flex-basis: clamp(138px, 24%, 242px);
     z-index: 3;
   }
   .char-card img {
     width: 100%;
     height: auto;
-    max-height: 228px;
+    max-height: 222px;
     object-fit: contain;
     display: block;
-    filter: drop-shadow(0 12px 14px rgba(112, 46, 12, 0.28));
+    filter: drop-shadow(0 12px 14px rgba(96, 46, 16, 0.26));
     user-select: none;
     pointer-events: none;
   }
   .char-card.hero img { max-height: 242px; }
 
   .char-bubble {
-    margin-bottom: -6px;
-    padding: 5px 12px;
+    margin-bottom: -4px;
+    padding: 4px 12px;
     border-radius: 999px;
-    background: linear-gradient(180deg, #fffdf2, #ffe394);
-    border: 2.5px solid #b82924;
-    color: #7c1814;
-    font-size: clamp(11px, 1.35vw, 15px);
+    background: var(--bubble-bg);
+    border: var(--bubble-border);
+    box-shadow: var(--bubble-shadow);
+    color: var(--ink);
+    font-size: clamp(11px, 1.35vw, 14.5px);
     font-weight: 900;
     white-space: nowrap;
-    box-shadow: 0 5px 12px rgba(120, 44, 14, 0.25);
     position: relative;
     z-index: 4;
   }
-  .char-bubble::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    bottom: -7px;
-    transform: translateX(-50%);
-    border-width: 7px 6px 0 6px;
-    border-style: solid;
-    border-color: #b82924 transparent transparent transparent;
-  }
   .char-shadow {
-    width: 68%;
+    width: 66%;
     height: 14px;
     margin-top: -10px;
     border-radius: 50%;
-    background: radial-gradient(ellipse, rgba(115, 50, 12, 0.34) 0%, transparent 72%);
+    background: radial-gradient(ellipse, rgba(98, 48, 16, 0.32) 0%, transparent 72%);
   }
 
-  /* Bottom Festive Banner */
+  /* Bottom Banner */
   .banner {
     display: none;
     margin: 4px auto 2px;
     width: min(94%, 780px);
     padding: 10px 20px;
-    border-radius: 18px;
-    background: linear-gradient(90deg, #a61e1c 0%, #d9382e 35%, #e64a38 50%, #d9382e 65%, #a61e1c 100%);
-    border: 3px solid #ffe07d;
+    border-radius: var(--sub-radius);
+    background: var(--banner-bg);
+    border: var(--banner-border);
+    box-shadow: var(--banner-shadow);
     color: #fff9db;
     font-family: var(--font-serif);
-    font-size: clamp(18px, 2.4vw, 29px);
+    font-size: clamp(18px, 2.35vw, 28px);
     font-weight: 900;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.04em;
     text-align: center;
     white-space: nowrap;
-    box-shadow: 0 10px 24px rgba(130, 32, 20, 0.36), inset 0 1px 0 rgba(255,255,255,0.4);
   }
   .banner.show {
     display: block;
     animation: popBounce 0.36s cubic-bezier(0.2, 1.45, 0.4, 1);
   }
-  .banner.shake {
-    animation: bannerShake 0.28s linear 2;
-  }
+  .banner.shake { animation: bannerShake 0.28s linear 2; }
 
-  /* ================= Clean Bright Control Panel ================= */
+  /* ================= Control Panel ================= */
   .panel {
     background: var(--card-bg);
-    border: 2.5px solid #ecc46f;
-    border-radius: 26px;
-    padding: 18px;
+    border: var(--card-border);
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+    padding: 17px;
     display: flex;
     flex-direction: column;
-    gap: 13px;
-    box-shadow: var(--shadow-warm), inset 0 1px 0 #fff;
+    gap: 12px;
+    transition: all 0.28s ease;
   }
   .panel-title {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding-bottom: 8px;
-    border-bottom: 2px dashed rgba(217, 155, 38, 0.35);
+    border-bottom: 2px dashed rgba(130, 82, 42, 0.25);
   }
   .panel-title h3 {
     margin: 0;
@@ -545,291 +602,245 @@
     font-weight: 900;
     padding: 3px 9px;
     border-radius: 999px;
-    background: #fff0c2;
-    border: 1px solid #e0ad48;
-    color: #8c4812;
+    background: #ffe99e;
+    border: 1.5px solid rgba(59, 35, 24, 0.4);
+    color: var(--ink);
   }
 
   .box {
-    background: #fffaf0;
-    border: 1.5px solid #eed08a;
-    border-radius: 18px;
-    padding: 12px 13px;
+    background: var(--sub-bg);
+    border: var(--sub-border);
+    border-radius: var(--sub-radius);
+    box-shadow: var(--sub-shadow);
+    padding: 11px 12px;
+    transition: all 0.24s ease;
   }
   .box-label {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 900;
-    color: #7c3515;
-    margin-bottom: 8px;
+    color: var(--ink);
+    margin-bottom: 7px;
   }
 
-  /* Big friendly 1-5 round selector */
+  /* Art Style Dual Switcher */
+  .art-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .art-btn {
+    border: var(--sub-border);
+    border-radius: 14px;
+    padding: 10px 6px;
+    background: #fff;
+    color: var(--ink);
+    font-size: 13.5px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: var(--sub-shadow);
+    transition: all 0.16s ease;
+    text-align: center;
+  }
+  .art-btn:hover { transform: translateY(-2px); }
+  .art-btn.active {
+    background: linear-gradient(135deg, #ffe27a, #f5b42a);
+    color: #3b1c0c;
+    box-shadow: var(--btn-shadow-bonus);
+    transform: translateY(-1px);
+  }
+  .art-btn span {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    opacity: 0.78;
+    margin-top: 2px;
+  }
+
+  /* Round Selector */
   .levels {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 7px;
+    gap: 6px;
   }
   .lvl {
-    border: 2px solid #e4b554;
+    border: var(--sub-border);
     background: #fff;
-    color: #7c3515;
-    border-radius: 14px;
-    padding: 10px 2px;
-    font-size: 15px;
+    color: var(--ink);
+    border-radius: 13px;
+    padding: 9px 2px;
+    font-size: 14.5px;
     font-weight: 900;
     cursor: pointer;
     transition: all 0.14s ease;
   }
-  .lvl:hover { background: #fff0c2; transform: translateY(-1px); }
+  .lvl:hover { transform: translateY(-1px); }
   .lvl.selected {
-    background: linear-gradient(180deg, #e03a32, #b01e1c);
+    background: linear-gradient(180deg, #ea493c, #bf2621);
     color: #fff8db;
-    border-color: #8f1715;
-    box-shadow: 0 5px 12px rgba(176, 30, 28, 0.32);
+    box-shadow: 0 3px 0 rgba(59, 35, 24, 0.55);
     transform: translateY(-2px);
   }
 
-  /* Primary Start & Makeup Bonus Buttons */
+  /* Core Buttons */
   .btn-start {
-    border: 2px solid #ffe08a;
+    border: var(--btn-border);
     border-radius: 18px;
-    padding: 15px 14px;
-    background: linear-gradient(180deg, #e84539 0%, #c42422 60%, #9b1817 100%);
+    padding: 14px 12px;
+    background: linear-gradient(180deg, #ec4c3e 0%, #c82924 100%);
     color: #fff9db;
-    font-size: 20px;
+    font-size: 19px;
     font-weight: 900;
-    letter-spacing: 0.04em;
     cursor: pointer;
-    box-shadow: 0 7px 0 #7a1211, 0 12px 24px rgba(155, 24, 23, 0.32);
-    transition: transform 0.09s ease, box-shadow 0.09s ease;
+    box-shadow: var(--btn-shadow-primary);
+    transition: transform 0.09s ease;
   }
-  .btn-start:hover { filter: brightness(1.06); }
-  .btn-start:active {
-    transform: translateY(4px);
-    box-shadow: 0 3px 0 #7a1211, 0 6px 12px rgba(155, 24, 23, 0.28);
-  }
+  .btn-start:active { transform: translateY(3px); }
 
   .btn-bonus {
-    border: 2px solid #d98212;
+    border: var(--btn-border);
     border-radius: 16px;
-    padding: 12px 14px;
-    background: linear-gradient(180deg, #ffe072 0%, #f5b42a 100%);
-    color: #5c1e0c;
-    font-size: 16.5px;
+    padding: 11px 12px;
+    background: linear-gradient(180deg, #ffe378 0%, #f5b42a 100%);
+    color: #3b1c0c;
+    font-size: 16px;
     font-weight: 900;
     cursor: pointer;
-    box-shadow: 0 5px 0 #b86c08, 0 8px 18px rgba(184, 108, 8, 0.22);
-    transition: transform 0.09s ease, box-shadow 0.09s ease;
+    box-shadow: var(--btn-shadow-bonus);
+    transition: transform 0.09s ease;
   }
-  .btn-bonus:hover { filter: brightness(1.04); }
-  .btn-bonus:active {
-    transform: translateY(3px);
-    box-shadow: 0 2px 0 #b86c08;
-  }
-  .btn-bonus.pulse {
-    animation: bonusPulse 1s ease-in-out infinite alternate;
-  }
+  .btn-bonus:active { transform: translateY(3px); }
+  .btn-bonus.pulse { animation: bonusPulse 0.9s ease-in-out infinite alternate; }
 
   .btn-reset {
-    border: 1.5px solid #e0be78;
+    border: var(--sub-border);
     background: #fff;
-    color: #7c5238;
+    color: var(--ink-soft);
     border-radius: 13px;
-    padding: 9px;
-    font-size: 13.5px;
+    padding: 8px;
+    font-size: 13px;
     font-weight: 800;
     cursor: pointer;
-    transition: background 0.14s ease;
   }
-  .btn-reset:hover { background: #fff2cf; }
 
-  /* Script style pills */
+  /* Script & Speed */
   .script-toggle {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 6px;
   }
   .script-btn {
-    border: 1.5px solid #e3b962;
+    border: var(--sub-border);
     background: #fff;
-    color: #7c3515;
+    color: var(--ink);
     border-radius: 11px;
-    padding: 8px 6px;
-    font-size: 12.5px;
-    font-weight: 800;
+    padding: 7px 5px;
+    font-size: 12px;
+    font-weight: 900;
     cursor: pointer;
-    transition: all 0.15s ease;
   }
   .script-btn.active {
-    background: linear-gradient(135deg, #d9382e, #ab201d);
+    background: linear-gradient(135deg, #e03f34, #b5241e);
     color: #fff8db;
-    border-color: #941c1a;
   }
-
-  /* Speed slider */
   .speed-row {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 9px;
     margin-top: 8px;
   }
-  .speed-row input[type="range"] {
-    flex: 1;
-    accent-color: #c92c28;
-    cursor: pointer;
-  }
+  .speed-row input[type="range"] { flex: 1; accent-color: #d9352b; cursor: pointer; }
   .speed-badge {
-    min-width: 52px;
+    min-width: 50px;
     text-align: center;
-    padding: 2px 7px;
+    padding: 2px 6px;
     border-radius: 999px;
-    background: #ffe9ad;
-    color: #8c2d19;
-    font-size: 12.5px;
+    background: #ffe99e;
+    border: 1px solid rgba(59, 35, 24, 0.35);
+    color: var(--ink);
+    font-size: 12px;
     font-weight: 900;
   }
 
-  /* Mode tabs for Quick Tags vs Custom */
+  /* Tags / Custom */
   .mini-tabs {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 4px;
     padding: 3px;
     border-radius: 11px;
-    background: #f7e4b6;
-    margin-bottom: 9px;
+    background: rgba(130, 82, 42, 0.14);
+    margin-bottom: 8px;
   }
   .mini-tab {
     border: 0;
     background: transparent;
-    color: #85523b;
-    padding: 6px;
+    color: var(--ink-soft);
+    padding: 5px;
     border-radius: 8px;
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 900;
     cursor: pointer;
   }
-  .mini-tab.active {
-    background: #fff;
-    color: #a61e1c;
-    box-shadow: 0 2px 6px rgba(130, 62, 16, 0.15);
-  }
-  .tags-wrap {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-  }
+  .mini-tab.active { background: #fff; color: #b5241e; }
+  .tags-wrap { display: flex; flex-wrap: wrap; gap: 5px; }
   .tag-chip {
-    padding: 5px 10px;
+    padding: 4px 9px;
     border-radius: 999px;
-    border: 1.5px solid #e3b962;
+    border: 1.5px solid rgba(59, 35, 24, 0.3);
     background: #fff;
-    color: #7c3515;
+    color: var(--ink);
     font-size: 12px;
     font-weight: 800;
     cursor: pointer;
   }
   .tag-chip.selected {
-    background: linear-gradient(135deg, #f5b42a, #d98212);
-    color: #fff;
-    border-color: #b86c08;
+    background: #f5b42a;
+    color: #3b1c0c;
+    border-color: #3b2318;
   }
-  .custom-fields {
-    display: none;
-    flex-direction: column;
-    gap: 7px;
-  }
+  .custom-fields { display: none; flex-direction: column; gap: 6px; }
   .custom-fields.show { display: flex; }
-  .custom-fields input,
-  .custom-fields textarea {
-    width: 100%;
-    padding: 8px 10px;
-    border-radius: 10px;
-    border: 1.5px solid #e3b962;
-    background: #fff;
-    color: var(--ink);
-    font-size: 13.5px;
-    font-weight: 700;
-    outline: none;
+  .custom-fields input, .custom-fields textarea {
+    width: 100%; padding: 7px 10px; border-radius: 10px;
+    border: 1.5px solid rgba(59, 35, 24, 0.35); background: #fff;
+    color: var(--ink); font-size: 13px; font-weight: 700; outline: none;
   }
-  .custom-fields textarea { min-height: 54px; resize: vertical; }
+  .custom-fields textarea { min-height: 50px; resize: vertical; }
+  .hint { font-size: 11.5px; color: var(--ink-soft); line-height: 1.45; font-weight: 700; }
 
-  .hint {
-    font-size: 12px;
-    color: var(--ink-soft);
-    line-height: 1.48;
-    font-weight: 600;
-  }
-
-  /* Focus Mode Floating Bar */
+  /* Focus Mode Bar */
   .focus-bar {
     display: none;
-    position: fixed;
-    left: 50%;
-    bottom: 16px;
-    transform: translateX(-50%);
-    z-index: 60;
-    padding: 8px 12px;
-    border-radius: 999px;
-    background: rgba(255, 251, 238, 0.96);
-    border: 2.5px solid #e0a636;
-    box-shadow: 0 12px 30px rgba(120, 48, 12, 0.28);
-    align-items: center;
-    gap: 8px;
+    position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%);
+    z-index: 60; padding: 8px 12px; border-radius: 999px;
+    background: var(--card-bg); border: var(--card-border); box-shadow: var(--card-shadow);
+    align-items: center; gap: 8px;
   }
   body.focus-mode .focus-bar { display: flex; }
 
-  /* Footer */
   .footer {
-    text-align: center;
-    font-size: 12.5px;
-    color: #8b5b3e;
-    line-height: 1.65;
-    font-weight: 700;
-    padding-top: 4px;
+    text-align: center; font-size: 12.5px; color: var(--ink-soft);
+    line-height: 1.65; font-weight: 700; padding-top: 4px;
   }
-  .footer strong { color: #9e1b18; }
+  .footer strong { color: var(--red-dark); }
 
-  /* ================= Animations ================= */
-  @keyframes trophyFloat {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-12px); }
-  }
-  @keyframes shadowBreath {
-    0%, 100% { transform: scale(1); opacity: 0.9; }
-    50% { transform: scale(0.84); opacity: 0.55; }
-  }
+  /* Animations */
+  @keyframes trophyFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-12px); } }
+  @keyframes shadowBreath { 0%, 100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(0.84); opacity: 0.52; } }
   @keyframes charPopIn {
-    0% { opacity: 0; transform: translateY(50px) scale(0.55, 0.45); }
-    65% { opacity: 1; transform: translateY(-12px) scale(0.95, 1.08); }
+    0% { opacity: 0; transform: translateY(48px) scale(0.55, 0.45); }
+    65% { opacity: 1; transform: translateY(-10px) scale(0.96, 1.06); }
     100% { opacity: 1; transform: translateY(0) scale(1, 1); }
   }
-  @keyframes charBounce {
-    0%, 100% { transform: translateY(0) rotate(-1deg); }
-    50% { transform: translateY(-16px) rotate(1deg); }
-  }
-  @keyframes medalPop {
-    0% { opacity: 0; transform: scale(0.4) translateY(-16px); }
-    100% { opacity: 1; transform: scale(1) translateY(0); }
-  }
-  @keyframes popBounce {
-    0% { opacity: 0; transform: scale(0.65); }
-    100% { opacity: 1; transform: scale(1); }
-  }
-  @keyframes bannerShake {
-    0%, 100% { transform: translateX(0); }
-    25% { transform: translateX(-6px); }
-    75% { transform: translateX(6px); }
-  }
-  @keyframes bonusPulse {
-    0% { box-shadow: 0 5px 0 #b86c08, 0 0 8px rgba(245, 180, 42, 0.35); }
-    100% { box-shadow: 0 5px 0 #b86c08, 0 0 22px rgba(245, 180, 42, 0.8); }
-  }
+  @keyframes charBounce { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-15px) rotate(1.5deg); } }
+  @keyframes medalPop { 0% { opacity: 0; transform: scale(0.4) translateY(-14px); } 100% { opacity: 1; transform: scale(1) translateY(0); } }
+  @keyframes popBounce { 0% { opacity: 0; transform: scale(0.65); } 100% { opacity: 1; transform: scale(1); } }
+  @keyframes bannerShake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+  @keyframes bonusPulse { 0% { filter: brightness(1); } 100% { filter: brightness(1.1); transform: scale(1.015); } }
 
-  /* ================= Responsive ================= */
   @media (max-width: 960px) {
     .workspace { grid-template-columns: 1fr; }
     .stage { min-height: 540px; }
@@ -837,8 +848,8 @@
   }
   @media (max-width: 600px) {
     .app { padding: 8px; }
-    .stage-inner { padding: 14px 10px 10px; }
-    .plaque { width: 96%; padding: 11px 14px; }
+    .stage-inner { padding: 12px 10px 10px; }
+    .plaque { width: 96%; padding: 10px 12px; }
     .char-card { flex-basis: 26%; }
     .char-card.hero { flex-basis: 30%; }
     .banner { white-space: normal; }
@@ -858,28 +869,20 @@
         <div class="brand-badge">🎊</div>
         <div>
           <h1 class="brand-title">班級萬用賀喜機</h1>
-          <div class="brand-sub">極速連珠炮報喜 ‧ 漏算一鍵補喜 ‧ 歡樂配樂不斷電</div>
+          <div class="brand-sub">蠟筆塗鴉 × 立體黏土雙畫風 ‧ 連賀 3 喜不冷場 ‧ 漏算一鍵補喜</div>
         </div>
       </div>
     </div>
     <div class="topbar-right">
-      <div class="class-pill" title="班級名稱會自動記憶">
+      <button type="button" class="util-btn" id="topArtToggle">🖍️ 切換：立體黏土風</button>
+      <div class="class-pill" title="班級名稱自動記憶">
         <span>班級</span>
         <select id="classSelect" aria-label="選擇班級">
-          <option value="701">701</option>
-          <option value="702">702</option>
-          <option value="703">703</option>
-          <option value="704">704</option>
-          <option value="705">705</option>
-          <option value="706">706</option>
-          <option value="707">707</option>
-          <option value="708">708</option>
-          <option value="709">709</option>
-          <option value="710">710</option>
-          <option value="7甲">7甲</option>
-          <option value="7乙">7乙</option>
-          <option value="7丙">7丙</option>
-          <option value="custom">自訂…</option>
+          <option value="701">701</option><option value="702">702</option><option value="703">703</option>
+          <option value="704">704</option><option value="705">705</option><option value="706">706</option>
+          <option value="707">707</option><option value="708">708</option><option value="709">709</option>
+          <option value="710">710</option><option value="7甲">7甲</option><option value="7乙">7乙</option>
+          <option value="7丙">7丙</option><option value="custom">自訂…</option>
         </select>
         <input id="classCustomInput" type="text" maxlength="8" placeholder="801" style="display:none" aria-label="自訂班級" />
       </div>
@@ -888,12 +891,11 @@
     </div>
   </header>
 
-  <!-- Main Workspace -->
+  <!-- Workspace -->
   <div class="workspace">
-    <!-- Left: Bright Illustrated Celebration Stage -->
+    <!-- Left: Celebration Stage -->
     <section class="stage" id="stage">
       <canvas id="sparkleCanvas"></canvas>
-
       <div class="stage-inner">
         <div class="stage-status">
           <div class="status-pill" id="statusText">🏆 準備好就按右邊開始賀喜！</div>
@@ -910,7 +912,7 @@
 
         <div class="arena">
           <div class="idle-wrap" id="idleWrap">
-            <img class="idle-trophy-img" src="./assets/idle-trophy.webp?v=3.0" alt="璀璨冠軍大金盃" />
+            <img class="idle-trophy-img" id="idleTrophyImg" src="./assets/crayon-trophy.webp?v=4.0" alt="慶祝大金盃" />
             <div class="idle-shadow"></div>
             <div class="idle-label" id="idleLabel">今天要幫 701 賀幾喜呢？</div>
           </div>
@@ -921,18 +923,27 @@
       </div>
     </section>
 
-    <!-- Right: Clean, Teacher-Friendly Control Panel -->
+    <!-- Right: Control Panel -->
     <aside class="panel">
       <div class="panel-title">
         <h3>🎛️ 慶祝控制台</h3>
-        <span class="panel-ver">v3.0 喜慶版</span>
+        <span class="panel-ver">v4.0 雙畫風</span>
       </div>
 
-      <!-- 1. Round Count (Default 3!) -->
+      <!-- Dual Art Style Switcher -->
+      <div class="box">
+        <div class="box-label"><span>🎨 切換慶祝畫風（即時換膚）</span></div>
+        <div class="art-grid" id="artGrid">
+          <button type="button" class="art-btn active" data-art="crayon">🖍️ 搞怪蠟筆風<span>粗眉塗鴉搞笑繪本</span></button>
+          <button type="button" class="art-btn" data-art="clay">🧸 立體黏土風<span>軟陶吉祥物公仔</span></button>
+        </div>
+      </div>
+
+      <!-- Round Selector -->
       <div class="box">
         <div class="box-label">
           <span>今天得幾個獎？（點選幾喜）</span>
-          <span id="lvlSummary" style="color:#c92c28">預設 3 喜</span>
+          <span id="lvlSummary" style="color:#c92c28">已選 3 喜</span>
         </div>
         <div class="levels" id="levels">
           <button type="button" class="lvl" data-level="1">1 喜</button>
@@ -943,12 +954,12 @@
         </div>
       </div>
 
-      <!-- 2. Core Actions: Start & Makeup Bonus -->
+      <!-- Core Buttons -->
       <button type="button" class="btn-start" id="startBtn">🎉 開始賀喜！（連賀 3 喜）</button>
       <button type="button" class="btn-bonus" id="bonusBtn">➕ 漏算了！再補一喜！</button>
       <button type="button" class="btn-reset" id="resetBtn">⏹ 清除／回到待機畫面</button>
 
-      <!-- 3. Hilarious Speech Script + Speed Slider -->
+      <!-- Hilarious Script & Speed -->
       <div class="box">
         <div class="box-label"><span>😂 爆笑賀詞與語速</span></div>
         <div class="script-toggle" id="scriptToggle">
@@ -956,14 +967,13 @@
           <button type="button" class="script-btn" data-script="funny">🤣 爆笑花式加碼</button>
         </div>
         <div class="speed-row">
-          <span style="font-size:12.5px;font-weight:900;color:#7c3515;white-space:nowrap">⚡ 語速</span>
+          <span style="font-size:12px;font-weight:900;white-space:nowrap">⚡ 語速</span>
           <input type="range" id="speedSlider" min="1.05" max="1.85" step="0.05" value="1.45" aria-label="報喜語速" />
           <span class="speed-badge" id="speedBadge">1.45x</span>
         </div>
-        <div class="hint" style="margin-top:6px">預設 1.45x 連珠炮報喜，每多一喜自動再加速升調，搭配歡樂配樂不冷場！</div>
       </div>
 
-      <!-- 4. Optional Quick Tags / Custom Subject -->
+      <!-- Optional Quick Tags / Custom -->
       <div class="box">
         <div class="mini-tabs">
           <button type="button" class="mini-tab active" id="tabTags">⚡ 快捷貼紙</button>
@@ -992,10 +1002,10 @@
   </footer>
 </div>
 
-<!-- Focus Mode Floating Controls -->
+<!-- Focus Mode Bar -->
 <div class="focus-bar">
-  <button type="button" class="btn-start" id="focusStartBtn" style="padding:9px 20px;font-size:15px;box-shadow:0 4px 0 #7a1211">🎉 開始賀喜</button>
-  <button type="button" class="btn-bonus" id="focusBonusBtn" style="padding:9px 16px;font-size:14.5px;box-shadow:0 4px 0 #b86c08">➕ 補一喜！</button>
+  <button type="button" class="btn-start" id="focusStartBtn" style="padding:8px 18px;font-size:15px">🎉 開始賀喜</button>
+  <button type="button" class="btn-bonus" id="focusBonusBtn" style="padding:8px 15px;font-size:14px">➕ 補一喜！</button>
   <button type="button" class="util-btn" id="focusResetBtn">⏹ 重置</button>
   <button type="button" class="util-btn" id="focusExitBtn">🎛️ 展開設定</button>
 </div>
@@ -1006,16 +1016,30 @@
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
 
-  /* ================= Assets & Storage ================= */
-  const CHAR_ASSETS = [
-    { src: './assets/char-1.webp?v=3.0', alt: '敲鑼報喜官少年', role: 'gong' },
-    { src: './assets/char-2.webp?v=3.0', alt: '雙馬尾彩球應援少女', role: 'cheer' },
-    { src: './assets/char-3.webp?v=3.0', alt: '皇冠捧盃霸主', role: 'mvp', hero: true },
-    { src: './assets/char-4.webp?v=3.0', alt: '國潮Q版小醒獅', role: 'lion' },
-    { src: './assets/char-5.webp?v=3.0', alt: '黃金禮砲狂歡同學', role: 'cannon' }
-  ];
+  /* ================= Dual Art Style Asset Packs ================= */
+  const ART_PACKS = {
+    crayon: {
+      trophy: './assets/crayon-trophy.webp?v=4.0',
+      chars: [
+        { src: './assets/crayon-1.webp?v=4.0', alt: '粗眉敲鑼報喜小哥', bubble: '報喜啦！' },
+        { src: './assets/crayon-2.webp?v=4.0', alt: '呆萌蠟筆小舞獅', bubble: '全班歡呼！' },
+        { src: './assets/crayon-3.webp?v=4.0', alt: '星星墨鏡捧盃霸主', bubble: '太強啦！', hero: true },
+        { src: './assets/crayon-4.webp?v=4.0', alt: '雙生敲鑼報喜夥伴', bubble: '穩贏的啦！' },
+        { src: './assets/crayon-5.webp?v=4.0', alt: '翻跟斗小舞獅夥伴', bubble: '再來一喜！' }
+      ]
+    },
+    clay: {
+      trophy: './assets/clay-trophy.webp?v=4.0',
+      chars: [
+        { src: './assets/clay-1.webp?v=4.0', alt: '福氣黏土達摩不倒翁', bubble: '報喜啦！' },
+        { src: './assets/clay-2.webp?v=4.0', alt: '開運招財黏土福氣喵', bubble: '全班歡呼！' },
+        { src: './assets/clay-3.webp?v=4.0', alt: '黃金皇冠黏土小雞王', bubble: '太強啦！', hero: true },
+        { src: './assets/clay-4.webp?v=4.0', alt: '福氣黏土小獅丸', bubble: '穩贏的啦！' },
+        { src: './assets/clay-5.webp?v=4.0', alt: '元氣奶油黏土小熊', bubble: '再來一喜！' }
+      ]
+    }
+  };
 
-  // Center-balanced order so 3 awards shows Herald Boy + MVP Champion (center!) + Cheer Girl
   const DISPLAY_ORDERS = {
     1: [2],
     2: [0, 2],
@@ -1029,14 +1053,13 @@
   const ZH_NUM = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
 
   const STORE = {
+    art: 'bio_award_v4_art',
     cls: 'bio_award_v3_class',
     rate: 'bio_award_v3_rate',
     script: 'bio_award_v3_script',
     audio: 'bio_award_v3_audio'
   };
 
-  /* ================= Script Banks (Hilarious & Fast!) ================= */
-  const BUBBLES = ['報喜啦！', '全班歡呼！', '太強啦！', '穩贏的啦！', '再來一喜！'];
   const FUNNY_LINES = [
     '恭喜老爺賀喜夫人！',
     '哇賽再來一喜恭喜老爺賀喜夫人！',
@@ -1052,12 +1075,14 @@
   ];
 
   /* ================= State ================= */
+  let artStyle = localStorage.getItem(STORE.art) || 'crayon';
+  if (!ART_PACKS[artStyle]) artStyle = 'crayon';
   let currentClass = localStorage.getItem(STORE.cls) || '701';
   let baseRate = Math.min(1.85, Math.max(1.05, parseFloat(localStorage.getItem(STORE.rate)) || 1.45));
-  let scriptStyle = localStorage.getItem(STORE.script) || 'classic'; // 'classic' | 'funny'
-  let audioMode = localStorage.getItem(STORE.audio) || 'all'; // 'all' | 'sfx' | 'mute'
-  let selectedCount = 3; // Default 3 per teacher habit!
-  let inputMode = 'tags'; // 'tags' | 'custom'
+  let scriptStyle = localStorage.getItem(STORE.script) || 'classic';
+  let audioMode = localStorage.getItem(STORE.audio) || 'all';
+  let selectedCount = 3;
+  let inputMode = 'tags';
   let selectedTag = '';
 
   let running = false;
@@ -1071,21 +1096,16 @@
   let bgmStep = 0;
   let bgmStopTimer = null;
 
-  /* ================= Helpers ================= */
   function toZh(n) { return ZH_NUM[n] || String(n); }
   function classForSpeech(cls) {
     const s = String(cls || '701').trim();
     if (/^\d{3}$/.test(s)) return s.split('').map(d => ZH_DIGITS[d] || d).join('');
     return s;
   }
-  function stripPauses(text) {
-    return String(text || '').replace(/[，、。！？；：,!?…\.]+/g, '').trim();
-  }
-  function escapeHtml(s) {
-    return String(s).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
-  }
+  function stripPauses(text) { return String(text || '').replace(/[，、。！？；：,!?…\.]+/g, '').trim(); }
+  function escapeHtml(s) { return String(s).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m])); }
 
-  /* ================= WebAudio Festive Engine (Singleton + Non-stop BGM) ================= */
+  /* ================= WebAudio Festive Engine ================= */
   function getCtx() {
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return null;
@@ -1093,270 +1113,171 @@
     if (audioCtx.state === 'suspended') audioCtx.resume().catch(() => {});
     return audioCtx;
   }
-
-  // Upbeat pentatonic festival beat to completely eliminate dead air between rounds!
   function playBgmTick() {
     if (audioMode === 'mute') return;
     try {
-      const ctx = getCtx();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const step = bgmStep % 8;
-      // Gentle bright melody (C5-D5-E5-G5-A5 pentatonic)
+      const ctx = getCtx(); if (!ctx) return;
+      const now = ctx.currentTime, step = bgmStep % 8;
       const melody = [523.25, 659.25, 783.99, 659.25, 880, 783.99, 659.25, 783.99];
-      const o = ctx.createOscillator();
-      const g = ctx.createGain();
-      o.type = 'triangle';
-      o.frequency.setValueAtTime(melody[step], now);
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'triangle'; o.frequency.setValueAtTime(melody[step], now);
       const vol = audioMode === 'all' ? 0.032 : 0.055;
-      g.gain.setValueAtTime(0.001, now);
-      g.gain.linearRampToValueAtTime(vol, now + 0.015);
-      g.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
-      o.connect(g);
-      g.connect(ctx.destination);
-      o.start(now);
-      o.stop(now + 0.16);
-
-      // Soft drum pulse on even beats
+      g.gain.setValueAtTime(0.001, now); g.gain.linearRampToValueAtTime(vol, now + 0.015); g.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
+      o.connect(g); g.connect(ctx.destination); o.start(now); o.stop(now + 0.16);
       if (step % 2 === 0) {
-        const d = ctx.createOscillator();
-        const dg = ctx.createGain();
-        d.type = 'sine';
-        d.frequency.setValueAtTime(step % 4 === 0 ? 128 : 102, now);
+        const d = ctx.createOscillator(), dg = ctx.createGain();
+        d.type = 'sine'; d.frequency.setValueAtTime(step % 4 === 0 ? 128 : 102, now);
         d.frequency.exponentialRampToValueAtTime(48, now + 0.09);
         dg.gain.setValueAtTime(audioMode === 'all' ? 0.05 : 0.085, now);
         dg.gain.exponentialRampToValueAtTime(0.001, now + 0.11);
-        d.connect(dg);
-        dg.connect(ctx.destination);
-        d.start(now);
-        d.stop(now + 0.12);
+        d.connect(dg); dg.connect(ctx.destination); d.start(now); d.stop(now + 0.12);
       }
       bgmStep++;
     } catch (_) {}
   }
-
   function startBgm() {
     clearTimeout(bgmStopTimer);
     if (bgmTimer || audioMode === 'mute') return;
-    bgmStep = 0;
-    playBgmTick();
-    bgmTimer = setInterval(playBgmTick, 185);
+    bgmStep = 0; playBgmTick(); bgmTimer = setInterval(playBgmTick, 185);
   }
-
   function stopBgmAfter(ms = 900) {
     clearTimeout(bgmStopTimer);
-    bgmStopTimer = setTimeout(() => {
-      if (bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; }
-    }, ms);
+    bgmStopTimer = setTimeout(() => { if (bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; } }, ms);
   }
-
   function playGongAndFanfare(round) {
     if (audioMode === 'mute') return;
     try {
-      const ctx = getCtx();
-      if (!ctx) return;
-      const now = ctx.currentTime;
-      const shift = Math.pow(2, Math.min(round - 1, 6) * 2 / 12);
-
-      // Crisp festive gong/cymbal accent
-      const gLen = Math.floor(ctx.sampleRate * 0.28);
-      const gBuf = ctx.createBuffer(1, gLen, ctx.sampleRate);
-      const gd = gBuf.getChannelData(0);
-      for (let i = 0; i < gLen; i++) {
-        gd[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / gLen, 2.2);
-      }
-      const gSrc = ctx.createBufferSource();
-      gSrc.buffer = gBuf;
-      const hp = ctx.createBiquadFilter();
-      hp.type = 'bandpass';
-      hp.frequency.value = 2600;
-      const gg = ctx.createGain();
-      gg.gain.value = 0.09;
-      gSrc.connect(hp); hp.connect(gg); gg.connect(ctx.destination);
-      gSrc.start(now);
-
-      // Punchy brass fanfare arpeggio
-      const notes = [392, 523.25, 659.25, 783.99];
-      if (round >= 3) notes.push(1046.5);
+      const ctx = getCtx(); if (!ctx) return;
+      const now = ctx.currentTime, shift = Math.pow(2, Math.min(round - 1, 6) * 2 / 12);
+      const gLen = Math.floor(ctx.sampleRate * 0.28), gBuf = ctx.createBuffer(1, gLen, ctx.sampleRate), gd = gBuf.getChannelData(0);
+      for (let i = 0; i < gLen; i++) gd[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / gLen, 2.2);
+      const gSrc = ctx.createBufferSource(); gSrc.buffer = gBuf;
+      const hp = ctx.createBiquadFilter(); hp.type = 'bandpass'; hp.frequency.value = 2600;
+      const gg = ctx.createGain(); gg.gain.value = 0.09;
+      gSrc.connect(hp); hp.connect(gg); gg.connect(ctx.destination); gSrc.start(now);
+      const notes = [392, 523.25, 659.25, 783.99]; if (round >= 3) notes.push(1046.5);
       notes.forEach((f, idx) => {
-        const st = now + idx * 0.055;
-        const o = ctx.createOscillator();
-        const og = ctx.createGain();
-        o.type = round >= 4 ? 'sawtooth' : 'triangle';
-        o.frequency.setValueAtTime(f * shift, st);
-        const lp = ctx.createBiquadFilter();
+        const st = now + idx * 0.055, o = ctx.createOscillator(), og = ctx.createGain(), lp = ctx.createBiquadFilter();
+        o.type = round >= 4 ? 'sawtooth' : 'triangle'; o.frequency.setValueAtTime(f * shift, st);
         lp.type = 'lowpass'; lp.frequency.value = 2400;
-        og.gain.setValueAtTime(0.001, st);
-        og.gain.linearRampToValueAtTime(round >= 4 ? 0.075 : 0.11, st + 0.015);
+        og.gain.setValueAtTime(0.001, st); og.gain.linearRampToValueAtTime(round >= 4 ? 0.075 : 0.11, st + 0.015);
         og.gain.exponentialRampToValueAtTime(0.001, st + 0.26);
-        o.connect(lp); lp.connect(og); og.connect(ctx.destination);
-        o.start(st); o.stop(st + 0.28);
+        o.connect(lp); lp.connect(og); og.connect(ctx.destination); o.start(st); o.stop(st + 0.28);
       });
     } catch (_) {}
   }
-
   function playApplause(dur = 0.9, vol = 0.14) {
     if (audioMode === 'mute') return;
     try {
-      const ctx = getCtx();
-      if (!ctx) return;
-      const len = Math.floor(ctx.sampleRate * dur);
-      const buf = ctx.createBuffer(1, len, ctx.sampleRate);
-      const d = buf.getChannelData(0);
+      const ctx = getCtx(); if (!ctx) return;
+      const len = Math.floor(ctx.sampleRate * dur), buf = ctx.createBuffer(1, len, ctx.sampleRate), d = buf.getChannelData(0);
       for (let i = 0; i < len; i++) {
         const t = i / ctx.sampleRate;
-        const env = Math.sin(Math.min(1, t / 0.08) * Math.PI * 0.5) * Math.pow(1 - t / dur, 1.4);
-        d[i] = (Math.random() * 2 - 1) * env * (0.65 + 0.35 * Math.sin(t * 82));
+        d[i] = (Math.random() * 2 - 1) * Math.sin(Math.min(1, t / 0.08) * Math.PI * 0.5) * Math.pow(1 - t / dur, 1.4) * (0.65 + 0.35 * Math.sin(t * 82));
       }
-      const src = ctx.createBufferSource();
-      src.buffer = buf;
-      const bp = ctx.createBiquadFilter();
-      bp.type = 'bandpass'; bp.frequency.value = 1500; bp.Q.value = 0.9;
-      const g = ctx.createGain();
-      g.gain.value = vol;
-      src.connect(bp); bp.connect(g); g.connect(ctx.destination);
-      src.start();
+      const src = ctx.createBufferSource(); src.buffer = buf;
+      const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1500; bp.Q.value = 0.9;
+      const g = ctx.createGain(); g.gain.value = vol;
+      src.connect(bp); bp.connect(g); g.connect(ctx.destination); src.start();
     } catch (_) {}
   }
 
-  /* ================= Fast Zero-Dead-Air Speech Engine ================= */
+  /* ================= Fast Speech ================= */
   let preferredVoice = null;
   function pickZhVoice() {
     if (!('speechSynthesis' in window)) return null;
     const voices = speechSynthesis.getVoices() || [];
-    preferredVoice =
-      voices.find(v => /zh[-_]TW/i.test(v.lang) && /Mei|Hsiao|Yating|Hanhan|Google|Natural/i.test(v.name)) ||
-      voices.find(v => /zh[-_]TW/i.test(v.lang)) ||
-      voices.find(v => /zh/i.test(v.lang)) ||
-      null;
+    preferredVoice = voices.find(v => /zh[-_]TW/i.test(v.lang) && /Mei|Hsiao|Yating|Hanhan|Google|Natural/i.test(v.name))
+      || voices.find(v => /zh[-_]TW/i.test(v.lang))
+      || voices.find(v => /zh/i.test(v.lang)) || null;
     return preferredVoice;
   }
-  if ('speechSynthesis' in window) {
-    pickZhVoice();
-    speechSynthesis.onvoiceschanged = pickZhVoice;
-  }
-
+  if ('speechSynthesis' in window) { pickZhVoice(); speechSynthesis.onvoiceschanged = pickZhVoice; }
   function cancelSpeech() {
     speechSeq++;
-    if ('speechSynthesis' in window) {
-      try { speechSynthesis.cancel(); } catch (_) {}
-    }
+    if ('speechSynthesis' in window) { try { speechSynthesis.cancel(); } catch (_) {} }
   }
-
-  // Zero artificial delay when speaking sequentially!
   function speakFast(rawText, rate, pitch) {
     const clean = stripPauses(rawText);
     return new Promise(resolve => {
-      if (audioMode !== 'all' || !('speechSynthesis' in window)) {
-        setTimeout(resolve, 680);
-        return;
-      }
+      if (audioMode !== 'all' || !('speechSynthesis' in window)) { setTimeout(resolve, 680); return; }
       const mySeq = ++speechSeq;
       const u = new SpeechSynthesisUtterance(clean);
-      u.lang = 'zh-TW';
-      if (preferredVoice) u.voice = preferredVoice;
+      u.lang = 'zh-TW'; if (preferredVoice) u.voice = preferredVoice;
       u.rate = Math.min(2.1, Math.max(0.9, rate));
       u.pitch = Math.min(1.5, Math.max(0.9, pitch));
-
       let finished = false;
-      const done = () => {
-        if (finished) return;
-        finished = true;
-        clearTimeout(safety);
-        resolve();
-      };
-      u.onend = done;
-      u.onerror = done;
+      const done = () => { if (finished) return; finished = true; clearTimeout(safety); resolve(); };
+      u.onend = done; u.onerror = done;
       const safety = setTimeout(done, Math.max(1600, Math.round(clean.length * 290 / u.rate)));
-      try {
-        if (mySeq === speechSeq && !cancelled) {
-          speechSynthesis.speak(u);
-        } else {
-          done();
-        }
-      } catch (_) {
-        done();
-      }
+      try { if (mySeq === speechSeq && !cancelled) speechSynthesis.speak(u); else done(); } catch (_) { done(); }
     });
   }
 
   /* ================= Sparkle & Confetti Canvas ================= */
-  const canvas = $('#sparkleCanvas');
-  const c2 = canvas.getContext('2d');
-  let dust = [];
-  let bursts = [];
-
+  const canvas = $('#sparkleCanvas'), c2 = canvas.getContext('2d');
+  let dust = [], bursts = [];
   function resizeCanvas() {
-    const r = canvas.parentElement.getBoundingClientRect();
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const r = canvas.parentElement.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
     canvas.width = Math.max(1, Math.floor(r.width * dpr));
     canvas.height = Math.max(1, Math.floor(r.height * dpr));
     c2.setTransform(dpr, 0, 0, dpr, 0, 0);
   }
   function initDust() {
-    dust = Array.from({ length: 28 }, () => ({
-      x: Math.random(), y: Math.random(),
-      r: 1.2 + Math.random() * 2.4,
-      vy: 0.0003 + Math.random() * 0.0006,
-      ph: Math.random() * 6.28
-    }));
+    dust = Array.from({ length: 24 }, () => ({ x: Math.random(), y: Math.random(), r: 1.2 + Math.random() * 2.2, vy: 0.0003 + Math.random() * 0.0005, ph: Math.random() * 6.28 }));
   }
   function spawnBurst(n = 36) {
-    const w = canvas.clientWidth || 720;
-    const h = canvas.clientHeight || 500;
+    const w = canvas.clientWidth || 720, h = canvas.clientHeight || 500;
     const colors = ['#f59e0b', '#ef4444', '#fbbf24', '#fff', '#ec4899', '#10b981', '#3b82f6'];
     for (let i = 0; i < n; i++) {
       const side = i % 3 === 0 ? 0.12 : i % 3 === 1 ? 0.88 : 0.5;
       const ang = (side === 0.5 ? -1.57 : side < 0.5 ? -1.08 : -2.06) + (Math.random() - 0.5) * 0.9;
       const spd = 4.5 + Math.random() * 8;
-      bursts.push({
-        x: w * side, y: h * (side === 0.5 ? 0.65 : 0.78),
-        vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd - 1.5,
-        w: 6 + Math.random() * 6, h: 4 + Math.random() * 4,
-        rot: Math.random() * 6.28, vrot: (Math.random() - 0.5) * 0.25,
-        color: colors[i % colors.length], life: 1, dec: 0.01 + Math.random() * 0.008
-      });
+      bursts.push({ x: w * side, y: h * (side === 0.5 ? 0.65 : 0.78), vx: Math.cos(ang) * spd, vy: Math.sin(ang) * spd - 1.5, w: 6 + Math.random() * 6, h: 4 + Math.random() * 4, rot: Math.random() * 6.28, vrot: (Math.random() - 0.5) * 0.25, color: colors[i % colors.length], life: 1, dec: 0.01 + Math.random() * 0.008 });
     }
   }
   function loopCanvas() {
-    const w = canvas.clientWidth || 720;
-    const h = canvas.clientHeight || 500;
+    const w = canvas.clientWidth || 720, h = canvas.clientHeight || 500;
     c2.clearRect(0, 0, w, h);
     for (const d of dust) {
       d.y -= d.vy; d.ph += 0.035;
       if (d.y < -0.02) { d.y = 1.02; d.x = Math.random(); }
-      const a = 0.28 + 0.42 * (0.5 + 0.5 * Math.sin(d.ph));
-      c2.beginPath();
-      c2.arc(d.x * w, d.y * h, d.r, 0, Math.PI * 2);
-      c2.fillStyle = `rgba(255, 215, 90, ${a.toFixed(2)})`;
-      c2.fill();
+      const a = 0.25 + 0.35 * (0.5 + 0.5 * Math.sin(d.ph));
+      c2.beginPath(); c2.arc(d.x * w, d.y * h, d.r, 0, Math.PI * 2);
+      c2.fillStyle = `rgba(255, 200, 75, ${a.toFixed(2)})`; c2.fill();
     }
     for (let i = bursts.length - 1; i >= 0; i--) {
       const p = bursts[i];
-      p.x += p.vx; p.y += p.vy; p.vy += 0.19; p.vx *= 0.985;
-      p.rot += p.vrot; p.life -= p.dec;
+      p.x += p.vx; p.y += p.vy; p.vy += 0.19; p.vx *= 0.985; p.rot += p.vrot; p.life -= p.dec;
       if (p.life <= 0 || p.y > h + 20) { bursts.splice(i, 1); continue; }
-      c2.save();
-      c2.globalAlpha = Math.max(0, p.life);
-      c2.translate(p.x, p.y); c2.rotate(p.rot);
-      c2.fillStyle = p.color;
-      c2.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
-      c2.restore();
+      c2.save(); c2.globalAlpha = Math.max(0, p.life); c2.translate(p.x, p.y); c2.rotate(p.rot);
+      c2.fillStyle = p.color; c2.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); c2.restore();
     }
     requestAnimationFrame(loopCanvas);
   }
   window.addEventListener('resize', resizeCanvas);
   initDust(); resizeCanvas(); loopCanvas();
-
   function fireConfetti(round = 1) {
-    spawnBurst(28 + round * 14);
+    spawnBurst(26 + round * 14);
     if (typeof window.confetti === 'function') {
-      window.confetti({ particleCount: 40 + round * 18, spread: 64 + round * 8, origin: { y: 0.66 }, zIndex: 100 });
+      window.confetti({ particleCount: 38 + round * 16, spread: 64 + round * 8, origin: { y: 0.66 }, zIndex: 100 });
       if (round >= 3) {
-        setTimeout(() => window.confetti({ particleCount: 42, angle: 60, spread: 62, origin: { x: 0.08, y: 0.72 }, zIndex: 100 }), 120);
-        setTimeout(() => window.confetti({ particleCount: 42, angle: 120, spread: 62, origin: { x: 0.92, y: 0.72 }, zIndex: 100 }), 120);
+        setTimeout(() => window.confetti({ particleCount: 40, angle: 60, spread: 62, origin: { x: 0.08, y: 0.72 }, zIndex: 100 }), 120);
+        setTimeout(() => window.confetti({ particleCount: 40, angle: 120, spread: 62, origin: { x: 0.92, y: 0.72 }, zIndex: 100 }), 120);
       }
     }
+  }
+
+  /* ================= Art Style Switching ================= */
+  function applyArtStyle(style) {
+    artStyle = ART_PACKS[style] ? style : 'crayon';
+    localStorage.setItem(STORE.art, artStyle);
+    document.documentElement.setAttribute('data-art', artStyle);
+    const pack = ART_PACKS[artStyle];
+    $('#idleTrophyImg').src = pack.trophy;
+    $$('.art-btn').forEach(b => b.classList.toggle('active', b.dataset.art === artStyle));
+    $('#topArtToggle').textContent = artStyle === 'crayon' ? '🧸 切換：立體黏土風' : '🖍️ 切換：搞怪蠟筆風';
+    if (currentRound > 0) renderCast(currentRound);
   }
 
   /* ================= Stage Rendering ================= */
@@ -1365,27 +1286,12 @@
     if (inputMode === 'custom') {
       const who = $('#whoInput').value.trim() || `${cls}同學`;
       const ev = $('#eventInput').value.trim() || '今天表現超級棒';
-      return {
-        title: `恭喜 ${who}！`,
-        sub: ev,
-        intro: `恭喜${who}${ev}`,
-        medalLabel: ev.slice(0, 10)
-      };
+      return { title: `恭喜 ${who}！`, sub: ev, intro: `恭喜${who}${ev}`, medalLabel: ev.slice(0, 10) };
     }
     if (selectedTag) {
-      return {
-        title: `${cls} ${selectedTag}！`,
-        sub: '全班歡呼！努力被大大看見啦！',
-        intro: `${classForSpeech(cls)}${selectedTag}`,
-        medalLabel: selectedTag
-      };
+      return { title: `${cls} ${selectedTag}！`, sub: '全班歡呼！努力被大大看見啦！', intro: `${classForSpeech(cls)}${selectedTag}`, medalLabel: selectedTag };
     }
-    return {
-      title: `${cls} 又得獎啦！`,
-      sub: '秩序、整潔、比賽、進步、背書過關……全班一起歡呼慶祝！',
-      intro: `${classForSpeech(cls)}又得獎啦`,
-      medalLabel: '喜慶大獎'
-    };
+    return { title: `${cls} 又得獎啦！`, sub: '秩序、整潔、比賽、進步、背書過關……全班一起歡呼慶祝！', intro: `${classForSpeech(cls)}又得獎啦`, medalLabel: '喜慶大獎' };
   }
 
   function renderCast(count) {
@@ -1393,27 +1299,24 @@
     const castEl = $('#cast');
     castEl.classList.add('show');
     const order = DISPLAY_ORDERS[Math.min(5, Math.max(1, count))];
-    castEl.innerHTML = order.map((idx) => {
-      const ch = CHAR_ASSETS[idx];
-      const bubble = BUBBLES[idx];
+    const pack = ART_PACKS[artStyle];
+    castEl.innerHTML = order.map(idx => {
+      const ch = pack.chars[idx];
       return `
         <div class="char-card ${ch.hero ? 'hero' : ''}">
-          <div class="char-bubble">${bubble}</div>
+          <div class="char-bubble">${ch.bubble}</div>
           <img src="${ch.src}" alt="${ch.alt}" />
           <div class="char-shadow"></div>
         </div>`;
     }).join('');
   }
-
   function renderMedals() {
     $('#medalRail').innerHTML = medals.map((m, i) => `
       <div class="medal-chip">
         <span class="medal-num">${i + 1}</span>
         <span>第 ${i + 1} 喜 ‧ ${escapeHtml(m)}</span>
-      </div>
-    `).join('');
+      </div>`).join('');
   }
-
   function showBanner(text, shake = false) {
     const b = $('#banner');
     b.textContent = text;
@@ -1422,143 +1325,84 @@
     b.classList.add('show');
     if (shake) b.classList.add('shake');
   }
-
   function updateRoundPill(cur, total) {
     const p = $('#roundPill');
     p.textContent = `第 ${cur} / ${total} 喜`;
     p.classList.add('show');
   }
-
   function updateStartBtnLabel() {
     $('#startBtn').textContent = `🎉 開始賀喜！（連賀 ${selectedCount} 喜）`;
     $('#lvlSummary').textContent = `已選 ${selectedCount} 喜`;
     $('#focusStartBtn').textContent = `🎉 連賀 ${selectedCount} 喜`;
   }
 
-  /* ================= Core Celebration Loop (Fast & Zero-Gap!) ================= */
+  /* ================= Core Celebration Loop ================= */
   function getRoundLine(roundNum, isBonus) {
-    if (isBonus) {
-      return BONUS_LINES[(roundNum - 1) % BONUS_LINES.length];
-    }
-    if (scriptStyle === 'funny') {
-      return FUNNY_LINES[(roundNum - 1) % FUNNY_LINES.length];
-    }
+    if (isBonus) return BONUS_LINES[(roundNum - 1) % BONUS_LINES.length];
+    if (scriptStyle === 'funny') return FUNNY_LINES[(roundNum - 1) % FUNNY_LINES.length];
     return '恭喜老爺賀喜夫人';
   }
-
-  async function triggerRoundVisualAndSpeech(r, total, isBonus) {
+  async function triggerRound(r, total, isBonus) {
     currentRound = r;
     const content = getContent();
     medals.push(isBonus ? '補喜加碼！' : content.medalLabel);
     if (medals.length > 6) medals = medals.slice(-6);
-
-    renderCast(r);
-    renderMedals();
-    updateRoundPill(r, total);
-
-    const statusMsg = isBonus
-      ? `➕ 漏算補喜！第 ${r} 喜加碼登場！`
-      : `🎊 第 ${r} 喜 ‧ 熱血賀喜中！`;
-    $('#statusText').textContent = statusMsg;
-
+    renderCast(r); renderMedals(); updateRoundPill(r, total);
+    $('#statusText').textContent = isBonus ? `➕ 漏算補喜！第 ${r} 喜加碼登場！` : `🎊 第 ${r} 喜 ‧ 熱血賀喜中！`;
     const bannerText = isBonus
       ? `🎉 補上第 ${r} 喜！恭喜老爺！賀喜夫人！ 🎉`
       : (r === total && total >= 3
           ? `🎉 ${toZh(total)}喜臨門！恭喜老爺！賀喜夫人！ 🎉`
           : `🎉 恭喜老爺！賀喜夫人！（第 ${r} 喜）🎉`);
     showBanner(bannerText, r >= 3 || isBonus);
-
-    playGongAndFanfare(r);
-    fireConfetti(r);
+    playGongAndFanfare(r); fireConfetti(r);
     playApplause(r === total ? 1.15 : 0.65, r === total ? 0.16 : 0.09);
-
-    // Ramp speed and pitch up slightly each round for maximum hype!
     const rampRate = baseRate + Math.min(r - 1, 5) * 0.06;
     const rampPitch = 1.06 + Math.min(r - 1, 5) * 0.05;
     await speakFast(getRoundLine(r, isBonus), rampRate, rampPitch);
   }
-
   async function startCelebration() {
-    cancelSpeech();
-    cancelled = false;
-    running = true;
-    currentRound = 0;
-    targetRounds = selectedCount;
-    medals = [];
-    renderMedals();
-    $('#bonusBtn').classList.remove('pulse');
-
+    cancelSpeech(); cancelled = false; running = true;
+    currentRound = 0; targetRounds = selectedCount; medals = [];
+    renderMedals(); $('#bonusBtn').classList.remove('pulse');
     const content = getContent();
     $('#mainTitle').textContent = content.title;
     $('#subTitle').textContent = content.sub;
     $('#statusText').textContent = `🚀 即將連賀 ${targetRounds} 喜！`;
-
-    startBgm();
-    playGongAndFanfare(1);
-    fireConfetti(1);
-
-    // Fast punchy opening shout — NO pause before Round 1!
+    startBgm(); playGongAndFanfare(1); fireConfetti(1);
     await speakFast(content.intro, baseRate, 1.06);
-
     let r = 1;
-    while (r <= targetRounds && !cancelled) {
-      await triggerRoundVisualAndSpeech(r, targetRounds, false);
-      r++;
-    }
-
+    while (r <= targetRounds && !cancelled) { await triggerRound(r, targetRounds, false); r++; }
     if (!cancelled) {
-      $('#statusText').textContent = `🎉 共 ${currentRound} 喜賀畢！漏算可按下方「再補一喜」`;
+      $('#statusText').textContent = `🎉 共 ${currentRound} 喜賀畢！漏算可按「再補一喜」`;
       $('#bonusBtn').classList.add('pulse');
-      playApplause(1.2, 0.18);
-      fireConfetti(Math.min(5, currentRound + 1));
+      playApplause(1.2, 0.18); fireConfetti(Math.min(5, currentRound + 1));
     }
-    running = false;
-    stopBgmAfter(950);
+    running = false; stopBgmAfter(950);
   }
-
-  // Dedicated "Forgot one award! Add 1 more!" button
   async function addBonusRound() {
-    // If nothing has run yet, just start normally with +1
-    if (currentRound === 0 && !running) {
-      await startCelebration();
-      return;
-    }
-    // If currently running, seamlessly extend targetRounds mid-flight!
+    if (currentRound === 0 && !running) { await startCelebration(); return; }
     if (running) {
-      targetRounds++;
-      updateRoundPill(currentRound, targetRounds);
+      targetRounds++; updateRoundPill(currentRound, targetRounds);
       $('#statusText').textContent = `➕ 已追加至 ${targetRounds} 喜！馬上接著賀！`;
-      playGongAndFanfare(targetRounds);
-      return;
+      playGongAndFanfare(targetRounds); return;
     }
-    // If finished, DO NOT replay from 1 — immediately add Round N+1 on stage!
-    cancelled = false;
-    running = true;
-    targetRounds = currentRound + 1;
-    $('#bonusBtn').classList.remove('pulse');
-    startBgm();
-    await triggerRoundVisualAndSpeech(targetRounds, targetRounds, true);
+    cancelled = false; running = true; targetRounds = currentRound + 1;
+    $('#bonusBtn').classList.remove('pulse'); startBgm();
+    await triggerRound(targetRounds, targetRounds, true);
     if (!cancelled) {
       $('#statusText').textContent = `🎉 成功補喜！目前共 ${currentRound} 喜！`;
-      $('#bonusBtn').classList.add('pulse');
-      playApplause(1.1, 0.16);
+      $('#bonusBtn').classList.add('pulse'); playApplause(1.1, 0.16);
     }
-    running = false;
-    stopBgmAfter(900);
+    running = false; stopBgmAfter(900);
   }
-
   function resetAll() {
-    cancelled = true;
-    running = false;
-    cancelSpeech();
+    cancelled = true; running = false; cancelSpeech();
     if (bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; }
     clearTimeout(bgmStopTimer);
-    currentRound = 0;
-    targetRounds = selectedCount;
-    medals = [];
+    currentRound = 0; targetRounds = selectedCount; medals = [];
     renderMedals();
-    $('#cast').classList.remove('show');
-    $('#cast').innerHTML = '';
+    $('#cast').classList.remove('show'); $('#cast').innerHTML = '';
     $('#idleWrap').style.display = 'flex';
     $('#banner').classList.remove('show', 'shake');
     $('#roundPill').classList.remove('show');
@@ -1567,7 +1411,7 @@
     $('#statusText').textContent = '🏆 準備好就按右邊開始賀喜！';
   }
 
-  /* ================= UI Sync & Event Binding ================= */
+  /* ================= UI Binding ================= */
   function syncClassTexts() {
     $('#plaqueTag').textContent = `✨ ${currentClass} 喜事速報 ✨`;
     $('#idleLabel').textContent = `今天要幫 ${currentClass} 賀幾喜呢？`;
@@ -1576,46 +1420,24 @@
       $('#subTitle').textContent = '秩序、整潔、比賽、進步、背書過關……全班一起歡呼慶祝！';
     }
   }
-
   function syncClassSelector() {
-    const sel = $('#classSelect');
-    const inp = $('#classCustomInput');
-    if (DEFAULT_CLASSES.includes(currentClass)) {
-      sel.value = currentClass;
-      inp.style.display = 'none';
-    } else {
-      sel.value = 'custom';
-      inp.style.display = 'inline-block';
-      inp.value = currentClass;
-    }
+    const sel = $('#classSelect'), inp = $('#classCustomInput');
+    if (DEFAULT_CLASSES.includes(currentClass)) { sel.value = currentClass; inp.style.display = 'none'; }
+    else { sel.value = 'custom'; inp.style.display = 'inline-block'; inp.value = currentClass; }
     syncClassTexts();
   }
-
   function syncAudioBtn() {
-    const map = { all: '🔊 語音＋配樂', sfx: '🎺 純慶典配樂', mute: '🔇 靜音' };
-    $('#audioModeBtn').textContent = map[audioMode] || map.all;
+    $('#audioModeBtn').textContent = { all: '🔊 語音＋配樂', sfx: '🎺 純慶典配樂', mute: '🔇 靜音' }[audioMode] || '🔊 語音＋配樂';
   }
 
-  $('#classSelect').onchange = e => {
-    if (e.target.value === 'custom') {
-      $('#classCustomInput').style.display = 'inline-block';
-      $('#classCustomInput').focus();
-    } else {
-      currentClass = e.target.value;
-      localStorage.setItem(STORE.cls, currentClass);
-      $('#classCustomInput').style.display = 'none';
-      syncClassTexts();
-    }
-  };
-  $('#classCustomInput').oninput = e => {
-    const v = e.target.value.trim();
-    if (v) {
-      currentClass = v;
-      localStorage.setItem(STORE.cls, currentClass);
-      syncClassTexts();
-    }
-  };
+  $('#artGrid').onclick = e => { const b = e.target.closest('.art-btn'); if (b) applyArtStyle(b.dataset.art); };
+  $('#topArtToggle').onclick = () => applyArtStyle(artStyle === 'crayon' ? 'clay' : 'crayon');
 
+  $('#classSelect').onchange = e => {
+    if (e.target.value === 'custom') { $('#classCustomInput').style.display = 'inline-block'; $('#classCustomInput').focus(); }
+    else { currentClass = e.target.value; localStorage.setItem(STORE.cls, currentClass); $('#classCustomInput').style.display = 'none'; syncClassTexts(); }
+  };
+  $('#classCustomInput').oninput = e => { const v = e.target.value.trim(); if (v) { currentClass = v; localStorage.setItem(STORE.cls, currentClass); syncClassTexts(); } };
   $('#audioModeBtn').onclick = () => {
     const cycle = ['all', 'sfx', 'mute'];
     audioMode = cycle[(cycle.indexOf(audioMode) + 1) % cycle.length];
@@ -1624,7 +1446,6 @@
     if (audioMode === 'mute' && bgmTimer) { clearInterval(bgmTimer); bgmTimer = null; }
     syncAudioBtn();
   };
-
   function toggleFocus(force) {
     const on = typeof force === 'boolean' ? force : !document.body.classList.contains('focus-mode');
     document.body.classList.toggle('focus-mode', on);
@@ -1634,74 +1455,51 @@
   }
   $('#focusModeBtn').onclick = () => toggleFocus();
   $('#focusExitBtn').onclick = () => toggleFocus(false);
-
   $('#levels').onclick = e => {
-    const b = e.target.closest('.lvl');
-    if (!b) return;
+    const b = e.target.closest('.lvl'); if (!b) return;
     selectedCount = Number(b.dataset.level);
     $$('.lvl').forEach(x => x.classList.toggle('selected', x === b));
     updateStartBtnLabel();
   };
-
   $('#scriptToggle').onclick = e => {
-    const b = e.target.closest('.script-btn');
-    if (!b) return;
-    scriptStyle = b.dataset.script;
-    localStorage.setItem(STORE.script, scriptStyle);
+    const b = e.target.closest('.script-btn'); if (!b) return;
+    scriptStyle = b.dataset.script; localStorage.setItem(STORE.script, scriptStyle);
     $$('.script-btn').forEach(x => x.classList.toggle('active', x === b));
   };
-
   $('#speedSlider').value = String(baseRate);
   $('#speedBadge').textContent = `${baseRate.toFixed(2)}x`;
   $('#speedSlider').oninput = e => {
-    baseRate = parseFloat(e.target.value);
-    localStorage.setItem(STORE.rate, String(baseRate));
+    baseRate = parseFloat(e.target.value); localStorage.setItem(STORE.rate, String(baseRate));
     $('#speedBadge').textContent = `${baseRate.toFixed(2)}x`;
   };
-
   $('#tabTags').onclick = () => {
-    inputMode = 'tags';
-    $('#tabTags').classList.add('active');
-    $('#tabCustom').classList.remove('active');
-    $('#quickTags').style.display = 'flex';
-    $('#customFields').classList.remove('show');
+    inputMode = 'tags'; $('#tabTags').classList.add('active'); $('#tabCustom').classList.remove('active');
+    $('#quickTags').style.display = 'flex'; $('#customFields').classList.remove('show');
   };
   $('#tabCustom').onclick = () => {
-    inputMode = 'custom';
-    $('#tabCustom').classList.add('active');
-    $('#tabTags').classList.remove('active');
-    $('#quickTags').style.display = 'none';
-    $('#customFields').classList.add('show');
+    inputMode = 'custom'; $('#tabCustom').classList.add('active'); $('#tabTags').classList.remove('active');
+    $('#quickTags').style.display = 'none'; $('#customFields').classList.add('show');
   };
-
   $('#quickTags').onclick = e => {
-    const c = e.target.closest('.tag-chip');
-    if (!c) return;
+    const c = e.target.closest('.tag-chip'); if (!c) return;
     selectedTag = selectedTag === c.dataset.tag ? '' : c.dataset.tag;
     $$('.tag-chip').forEach(x => x.classList.toggle('selected', x.dataset.tag === selectedTag));
   };
+  $('#startBtn').onclick = startCelebration; $('#focusStartBtn').onclick = startCelebration;
+  $('#bonusBtn').onclick = addBonusRound; $('#focusBonusBtn').onclick = addBonusRound;
+  $('#resetBtn').onclick = resetAll; $('#focusResetBtn').onclick = resetAll;
 
-  $('#startBtn').onclick = startCelebration;
-  $('#focusStartBtn').onclick = startCelebration;
-  $('#bonusBtn').onclick = addBonusRound;
-  $('#focusBonusBtn').onclick = addBonusRound;
-  $('#resetBtn').onclick = resetAll;
-  $('#focusResetBtn').onclick = resetAll;
-
-  // Keyboard shortcut: Space to celebrate / Esc to exit focus
   document.addEventListener('keydown', e => {
     if (e.code === 'Space' && !e.repeat) {
       const tag = (document.activeElement && document.activeElement.tagName) || '';
       if (['INPUT', 'TEXTAREA', 'SELECT', 'BUTTON'].includes(tag)) return;
       e.preventDefault();
-      if (currentRound > 0 && !running) addBonusRound();
-      else startCelebration();
-    } else if (e.code === 'Escape' && document.body.classList.contains('focus-mode')) {
-      toggleFocus(false);
-    }
+      if (currentRound > 0 && !running) addBonusRound(); else startCelebration();
+    } else if (e.code === 'Escape' && document.body.classList.contains('focus-mode')) toggleFocus(false);
   });
 
   // Init
+  applyArtStyle(artStyle);
   syncClassSelector();
   syncAudioBtn();
   updateStartBtnLabel();
